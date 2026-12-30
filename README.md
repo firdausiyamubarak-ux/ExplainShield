@@ -59,13 +59,13 @@ As a student from India building tools that address global security challenges, 
 - ROC-AUC 0.9942 is measured on 50,000-file test sample from a benchmark dataset. it is not a measure of real world performance.
 - SHAP values were computed on 300 test samples.
 - The MITRE ATT$CK mapping is a hand assigned prototype. it is not validated and does not follow EMBER's documented feature groups. indicative only.
-- The live demo's mapping covers only the first 15 features, and demo mode uses random input.
+- The live demo applies the same prototype ATT$CK mapping to all 2,381 features. demo mode uses random input; real input must be a raw 2,381-value feature vector.
   
 ## Tech Stack
 
 - **Model:** LightGBM
 - **Explainability:** SHAP (TreeExplainer)
-- **Dataset:** EMBER 2018 (1M PE files)
+- **Dataset:** trained on a 200,000-file subsample of EMBER 2018 
 - **Threat Intel:** MITRE ATT&CK Framework
 - **Interface:** Gradio
 - **Environment:** Kaggle (GPU T4 x2)
