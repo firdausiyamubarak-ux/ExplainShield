@@ -54,7 +54,7 @@ As a student from India building tools that address global security challenges, 
 | T1059 | Command & Scripting Interpreter |
 | T1027 | Obfuscated Files or Information |
 
-_##Limitations_
+**##Limitations**
 - Trained on a 200,000-file random subsample of EMBER 2018 v2 (about 150,000 labelled) because the full data exceeded available memory.
 - ROC-AUC 0.9942 is measured on 50,000-file test sample from a benchmark dataset. it is not a measure of real world performance.
 - SHAP values were computed on 300 test samples.
